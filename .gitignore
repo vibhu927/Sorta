@@ -4,3 +4,4 @@ out/
 uploads_tmp/
 .env*.local
 .DS_Store
+config.bat
